@@ -1,4 +1,4 @@
-### Welcome to the BlackBox Wiki
+### Project Pages
 
 * [BlackBox Overview (Project Page)](http://www.operant.io/BlackBox)
 * [BlackBox Server Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Server-Setup)
