@@ -1,6 +1,6 @@
-### Welcome to the BlackBox wiki.
+### Welcome to the BlackBox Wiki
 
-* [BlackBox Overview](http://www.operant.io/BlackBox)
+* [BlackBox Overview](http://www.operant.io/BlackBox)(Project Page)
 * [BlackBox Server Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Server-Setup)
 * [BlackBox Client Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Client-Setup)
 
