@@ -5,12 +5,10 @@ The following assumes [you have decided where you will host your server](http://
 
 > Note: for the most part, this is a straightforward openVPN setup on a debian-based server.  There are many tutorials out there that may be better suited for your needs.  This is provided here for completeness.
 
-Once your shiny new server is up and running, SSH into it.  Make sure your system is up to date with the usual `apt-get update && apt-get upgrade -y`, and `apt-get dist-upgrade` if necessary.
+Once your shiny new server is up and running, SSH into it.  Make sure your system is up to date with the usual `apt-get update && apt-get upgrade -y`, and then `apt-get dist-upgrade` for good measure.
 
-Many VPS providers will allow you to SSH into the system as root by default.  You will want to disable this.  Create a standard user, if necessary: `adduser "username"`.  Accept the defaults at the prompts, and enter a password for the new user. Add the new user to the sudoers group: `adduser "username" sudo`. Log out, and then SSH back in as the new user.
+> DNS: You may want to configure an easy-to-remember dns name for your server (i.e. "vpn.mydomain.com").  You will need the public IP address of your new server, and a DNS provider.  DynamicDNS will also work.  I recommend setting this up now, while you are configuring your server.  By the time you are done, the DNS name should have propagated. Remember the name you choose here, you will need it later.
 
-> DNS: You may want to configure an easy-to-remember dns name for your server (i.e. "vpn.mydomain.com").  You will need the public IP address of your new server, and a DNS provider.  DynamicDNS will also work.  I recommend setting this up now, while you are configuring your server.  By the time you are done, the DNS name should have propagated.
-
-
+Many VPS providers will allow you to SSH into the system as root by default.  You will want to disable this.  Create a standard user, if necessary: `adduser "username"`.  Accept the defaults at the prompts, and enter a password for the new user. Add the new user to the sudoers group: `adduser "username" sudo`. Log out, and then SSH back in as the new user. Edit ssh_config to disallow SSH as root: `sudo vim /etc/ssh/sshd_config` and change the line: `PermitRootLogin yes` to `PermitRootLogin no`.  Save the change and restart SSH `sudo /etc/init.d/ssh restart` for the change to take effect.
 
 
