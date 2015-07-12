@@ -11,6 +11,7 @@ Once your shiny new server is up and running, SSH into it.  Make sure your syste
 
 Many VPS providers will allow you to SSH into the system as root by default.  You will want to disable this.  Create a standard user, if necessary: `adduser "username"`.  Accept the defaults at the prompts, and enter a password for the new user. Add the new user to the sudoers group: `adduser "username" sudo`. Log out, and then SSH back in as the new user. Edit ssh_config to disallow SSH as root: `sudo vim /etc/ssh/sshd_config` and change the line: `PermitRootLogin yes` to `PermitRootLogin no`.  Save the change and restart SSH `sudo /etc/init.d/ssh restart` for the change to take effect. Log out, and SSH back in as the new user.
 
-More to come...
+Now, let's make sure we have all of our prerequisite packages installed: `sudo apt-get install openvpn iptables-persistent fail2ban`. When iptables-presistent is installed, it will prompt to save the current rules (IPv4 and IPv6). Accepting the defaults is fine for now. 
 
+More to come...
 
