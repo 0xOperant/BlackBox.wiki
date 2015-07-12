@@ -13,5 +13,8 @@ Many VPS providers will allow you to SSH into the system as root by default.  Yo
 
 Now, let's make sure we have all of our prerequisite packages installed: `sudo apt-get install openvpn iptables-persistent fail2ban`. When iptables-presistent is installed, it will prompt to save the current rules (IPv4 and IPv6). Accepting the defaults is fine for now. 
 
-More to come...
+The package fail2ban protects the server from SSH brute-force attempts.  Depending on your selection of VPS host, this is **very** important. To configure, edit the jail.conf file: `sudo vim /etc/fail2ban/jail.conf`. By default, fail2ban will monitor SSH connections attempts.  I prefer to extend the amount of time an IP is "jailed,"  from 600 seconds (10 mins) to 3600 (60 mins): `bantime = 3600`.
 
+
+
+More to come...
