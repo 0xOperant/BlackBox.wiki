@@ -1,3 +1,3 @@
-[BlackBox Project Page](http://www.operant.io/blackbox/)
+[BlackBox Project Page](http://www.operant.io/BlackBox/)
 
 [Home Page](http://www.operant.io/)
