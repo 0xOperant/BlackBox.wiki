@@ -1,6 +1,6 @@
 ### Project Pages
 
-* [BlackBox Server Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Server-Setup)
+* [BlackBox Manual Server Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Server-Setup)
 * [BlackBox Client Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Client-Setup)
 
 ### To Do
