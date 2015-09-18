@@ -1,5 +1,6 @@
 ### Project Pages
 
+* [BlackBox Server Setup Scripts](https://github.com/belldavidr/BlackBox/blob/master/README.md)
 * [BlackBox Manual Server Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Server-Setup)
 * [BlackBox Client Setup](https://github.com/belldavidr/BlackBox/wiki/BlackBox-Client-Setup)
 
